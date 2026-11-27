@@ -938,7 +938,7 @@ const DEFAULT_CATS = [
 window.DEFAULT_CATS = DEFAULT_CATS;
 
 // ── 類別固定排序：列在此清單的類別依序排列，未列出的自訂類別依原順序排在最後 ──
-const CAT_ORDER = ['三年級','四年級','五年級','六年級','七年級','八年級','九年級','教學應用','教學文章','AI程式設計','skill','休閒（動動腦）'];
+const CAT_ORDER = ['三年級','四年級','五年級','六年級','七年級','八年級','九年級','教學應用','教學文章','AI程式設計','skill','待公佈','休閒（動動腦）'];
 function orderCats(cats) {
   return cats.slice().sort((a, b) => {
     const ia = CAT_ORDER.indexOf(a.key), ib = CAT_ORDER.indexOf(b.key);
@@ -1060,6 +1060,8 @@ const STATIC_SKILL_REPORTS = [
 
 function staticPortalEntries() {
   return [...staticTeachingArticles(), ...STATIC_SKILL_REPORTS, {
+    cat: "待公佈", name: "待公佈網站｜Google 帳號登入", url: "https://ai-skill-atlas.vercel.app/unpublished", icon: "🔒"
+  }, {
     cat: "網站設計", name: "GitHub 完全實戰手冊", url: "https://github-handbook-zh-tw.vercel.app/handbook/", icon: "📚"
   }, {
     cat: "網站設計", name: "BearFlow 影片工作室｜個人專業影片製作工作室。開啟時需要先登入 Vercel 帳號。", url: "https://bearflow-ai-video-studio.vercel.app/", icon: "🎬"
@@ -1090,7 +1092,7 @@ function withoutRetiredCategories(cats) {
 
 function ensureStaticTeachingArticleCategory(cats) {
   const source = withoutRetiredCategories(cats);
-  const staticCategories = [STATIC_TEACHING_ARTICLE_CATEGORY, STATIC_AI_PROGRAMMING_CATEGORY, { key: "網站設計", emoji: "🎨", desc: "網站設計與開發資源", color: "#6c5ce7", custom: true }];
+  const staticCategories = [{ key: "待公佈", emoji: "🔒", desc: "私人網站收藏，須以授權 Google 帳號登入", color: "#526c84", custom: true }, STATIC_TEACHING_ARTICLE_CATEGORY, STATIC_AI_PROGRAMMING_CATEGORY, { key: "網站設計", emoji: "🎨", desc: "網站設計與開發資源", color: "#6c5ce7", custom: true }];
   const missingCategories = staticCategories.filter(category => !source.some(c => c.key === category.key));
   const merged = [...source, ...missingCategories];
   return orderCats(applyCatEmoji(dedupeCatsByKey(merged)));
@@ -1416,6 +1418,7 @@ const MATERIAL_ICON_MAP = {
 };
 
 const CAT_EMOJI_MAP = {
+    '待公佈': '🔒',
     '三年級': '🌱',
     '四年級': '🌿',
     '五年級': '🌲',
