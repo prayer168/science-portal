@@ -3,6 +3,12 @@
 
 ---
 
+## 2026-11-30 更新：AI教師工作流研習學習站
+
+- 在「教學應用」加入 `https://prayer168.github.io/ai-teacher-workflow-workshop/`，名稱「AI教師工作流｜錦湖國小研習學習站」，圖示 🧭。
+- 沿用 `data/ai-teaching-articles.js` 固定清單與既有合併去重機制，不寫入Firestore；技術文件及統計頁讀取相同清單。
+- 網站區分新版80頁文字導覽與2026-09-24原版80頁簡報，並提供本機保存學習單及互動練習。
+
 ## 2026-11-18 更新：太陽系探險家
 
 - 將 `https://prayer168.github.io/solar-system-explorer/` 加入「科學探究」，名稱為「太陽系探險家｜3D 互動太陽系，可比大小、比距離、銀河系縮放、自動導覽」，圖示 🪐。

@@ -298,5 +298,11 @@ window.AI_TEACHING_ARTICLES = [
     "name": "太陽系探險家｜3D 互動太陽系，可比大小、比距離、銀河系縮放、自動導覽",
     "url": "https://prayer168.github.io/solar-system-explorer/",
     "icon": "🪐"
+  },
+  {
+    "cat": "教學應用",
+    "name": "AI教師工作流｜錦湖國小研習學習站",
+    "url": "https://prayer168.github.io/ai-teacher-workflow-workshop/",
+    "icon": "🧭"
   }
 ];
