@@ -301,13 +301,13 @@ window.AI_TEACHING_ARTICLES = [
   },
   {
     "cat": "教學應用",
-    "name": "AI教師工作流｜錦湖國小研習學習站",
+    "name": "AI教師工作流｜錦湖國小研習學習站第一版",
     "url": "https://prayer168.github.io/ai-teacher-workflow-workshop/",
     "icon": "🧭"
   },
   {
     "cat": "教學應用",
-    "name": "電磁鐵與單極馬達｜120分鐘教師探究研習",
+    "name": "AI教師工作流｜電磁鐵與單極馬達 錦湖國小研習學習站第二版",
     "url": "https://prayer168.github.io/electromagnet-homopolar-motor-workshop/",
     "icon": "🧲"
   }
