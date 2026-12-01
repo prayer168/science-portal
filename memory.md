@@ -3,6 +3,12 @@
 
 ---
 
+## 2026-12-01 更新：電磁鐵與單極馬達教師研習
+
+- 「教學應用」新增「電磁鐵與單極馬達｜120分鐘教師探究研習」，網址 https://prayer168.github.io/electromagnet-homopolar-motor-workshop/ ，圖示 🧲。
+- 沿用 data/ai-teaching-articles.js 的固定入口與合併去重，不寫入Firestore；快取參數改為20261201-electromagnet-workshop。
+- 正式入口、技術文件及data-chart已核對，教學應用為31筆，統計清單可見新研習。原AI教師研習入口保留。
+
 ## 2026-11-30 更新：AI教師工作流研習學習站
 
 - 在「教學應用」加入 `https://prayer168.github.io/ai-teacher-workflow-workshop/`，名稱「AI教師工作流｜錦湖國小研習學習站」，圖示 🧭。
