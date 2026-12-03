@@ -311,4 +311,10 @@ window.AI_TEACHING_ARTICLES = [
     "url": "https://prayer168.github.io/electromagnet-homopolar-motor-workshop/",
     "icon": "🧲"
   }
+  ,{
+    "cat": "教學應用",
+    "name": "廚房裡的科學｜三年級材料辨識與溶解說課",
+    "url": "https://prayer168.github.io/science-portal/teaching/kitchen-science/",
+    "icon": "🧪"
+  }
 ];
