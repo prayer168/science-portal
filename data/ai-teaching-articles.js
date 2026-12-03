@@ -313,7 +313,7 @@ window.AI_TEACHING_ARTICLES = [
   }
   ,{
     "cat": "教學應用",
-    "name": "廚房裡的科學｜三年級材料辨識與溶解說課",
+    "name": "2026-11-17 南區策略聯盟說課教材網站",
     "url": "https://prayer168.github.io/science-portal/teaching/kitchen-science/",
     "icon": "🧪"
   }
