@@ -1,5 +1,11 @@
 window.AI_TEACHING_ARTICLES = [
   {
+    "cat": "科展",
+    "name": "從好奇心到科學發展｜科展精神、態度與研究方法",
+    "url": "https://prayer168.github.io/from-curiosity-to-scientific-development/",
+    "icon": "🔎"
+  },
+  {
     "cat": "教學文章",
     "name": "2026-10-19｜第一次失敗後，先別急著救：用「錯—釋—修—驗」把 PBL 試做變成科學推理",
     "url": "articles/pbl/2026-10-19.html",

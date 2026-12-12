@@ -1,4 +1,10 @@
 # 🐻 Science Portal — memory.md
+
+## 2026-12-12 更新：從好奇心到科學發展
+
+- 「科展」新增「從好奇心到科學發展｜科展精神、態度與研究方法」，網址 https://prayer168.github.io/from-curiosity-to-scientific-development/ ，圖示 🔎。
+- 沿用 data/ai-teaching-articles.js 固定清單及既有去重合併，Firestore同步後仍顯示，不直接寫入Firestore。入口腳本快取版本改為20261212-science-fair-workshop。
+- 研習教材共41頁（新增封面＋原40頁），含四個活動、20組提示詞及教師備忘。
 > 最後更新：2026-11-10　專案：prayer168/science-portal
 
 ---
