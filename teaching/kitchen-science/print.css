@@ -21,3 +21,31 @@ td { width: 39%; height: 48px; }
     h2 { break-after: avoid; }
     .worksheet section, tr { break-inside: avoid; }
 }
+
+.format-links { display: inline-flex; gap: 12px; align-items: center; }
+.worksheet { font-size: 14pt; line-height: 1.35; }
+.worksheet h1 { font-size: clamp(18pt, 4vw, 22pt); }
+.worksheet h2 { font-size: 16pt; }
+.worksheet table { table-layout: fixed; font-size: 14pt; }
+.worksheet thead { background: #e8f4ee; }
+.worksheet th:first-child { width: 20%; }
+.worksheet td { height: 22mm; }
+.worksheet .writing-line { min-height: 9mm; border-bottom: 1px solid #7c9290; }
+@media print {
+    .worksheet { font-size: 14pt; }
+    .worksheet h1 { font-size: 22pt; }
+    .worksheet h2 { margin: 10px 0 4px; }
+    .worksheet p { margin: 4px 0; }
+}
+
+.teacher-plan h3 { margin: 0 0 5px; font-size: 1.05rem; }
+.teacher-plan dl { margin: 6px 0; }
+.teacher-plan dt { font-weight: 700; }
+.teacher-plan dd { margin: 0 0 8px; }
+.lesson-block {
+    margin: 10px 0;
+    padding: 10px 13px;
+    border-left: 3px solid #5e9b8b;
+    background: #f4faf7;
+}
+@media print { .lesson-block { break-inside: avoid; } }
