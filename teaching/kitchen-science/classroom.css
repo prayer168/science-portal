@@ -91,3 +91,60 @@
     #journey .lesson-timeline li { padding-block: 5px; }
     #experiment-run .steps { margin-block: 12px; }
 }
+
+.screen[data-layout="scroll"] {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+}
+.screen[data-layout="scroll"] .fit {
+    position: static;
+    margin-inline: auto;
+    padding-block: clamp(16px, 3vw, 32px);
+    transform: none;
+}
+.teaching-kit { max-width: 980px; }
+.teaching-kit .kit-card {
+    margin-top: 14px;
+    padding: clamp(12px, 3vw, 22px);
+    border-radius: 12px;
+    background: #eff9f5;
+    color: #173e34;
+}
+.teaching-kit h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.kit-materials { margin: 0; }
+.kit-materials dt { font-weight: 780; }
+.kit-materials dd { margin: 3px 0 12px; line-height: 1.5; }
+.kit-materials dd:last-child { margin-bottom: 0; }
+.kit-materials a { color: #095d49; }
+.kit-file-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.kit-file-links a {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    min-height: 36px;
+    border-radius: 6px;
+    background: #d9f3e8;
+    font-weight: 700;
+}
+.kit-table { width: 100%; border-collapse: collapse; font-size: .98rem; }
+.kit-table caption { text-align: left; font-size: .87rem; padding: 0 0 6px; }
+.kit-table th, .kit-table td {
+    border-bottom: 1px solid #b7d5c9;
+    padding: 7px 9px;
+    text-align: left;
+    vertical-align: top;
+}
+.kit-table thead { background: #d9eee5; }
+.kit-table th:first-child { width: 60%; }
+.kit-shared th:first-child { width: 72%; }
+.kit-table th[scope="row"] span { display: block; font-size: .9em; font-weight: 400; margin-top: 2px; }
+.kit-note { margin: 9px 0 0; font-size: .9rem; }
+.kit-check { margin: 0; padding-left: 1.5em; }
+.kit-check li + li { margin-top: 5px; }
+@media (max-width: 500px) {
+    .teaching-kit .resource-nav button { flex: 1 1 31%; }
+    .kit-table { font-size: .88rem; }
+    .kit-table th, .kit-table td { padding: 6px 4px; }
+    .kit-shared th:first-child { width: 67%; }
+}
