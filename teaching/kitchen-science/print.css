@@ -1,0 +1,23 @@
+:root { font-family: system-ui, "Microsoft JhengHei", sans-serif; color: #142d2b; background: #ecf5f1; line-height: 1.55; }
+* { box-sizing: border-box; }
+body { max-width: 860px; margin: auto; padding: clamp(12px, 4vw, 32px); }
+main { background: white; padding: clamp(14px, 4vw, 32px); border-radius: 12px; }
+nav { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+nav a, nav button { color: #145d50; font: inherit; }
+nav button { background: white; border: 1px solid; border-radius: 5px; cursor: pointer; padding: 4px 10px; }
+h1 { margin: 0; font-size: clamp(1.35rem, 4vw, 2rem); }
+h2 { color: #165e52; font-size: 1.13rem; margin: 16px 0 4px; }
+p { margin: 5px 0 9px; }
+.subtitle { margin-top: 8px; font-weight: 600; }
+.writing { border-bottom: 1px solid #7c9290; height: 30px; }
+table { border-collapse: collapse; width: 100%; }
+td, th { border: 1px solid #7c9290; text-align: left; padding: 7px; }
+td { width: 39%; height: 48px; }
+@page { size: A4; margin: 13mm; }
+@media print {
+    :root { color: black; background: white; font-size: 11pt; }
+    body, main { max-width: none; margin: 0; padding: 0; }
+    nav { display: none; }
+    h2 { break-after: avoid; }
+    .worksheet section, tr { break-inside: avoid; }
+}

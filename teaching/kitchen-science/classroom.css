@@ -1,0 +1,14 @@
+.lesson-timeline { list-style: none; padding: 0; display: grid; gap: 7px; }
+.lesson-timeline li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 12px; padding: 8px 13px; background: #eff9f5; color: #103d35; border-radius: 8px; }
+.lesson-timeline strong { color: #08755a; }
+.lesson-timeline p { margin: 2px 0 0; }
+.document-links { align-items: center; }
+.nav-link { align-self: center; padding: 7px; }
+@media (max-width: 700px) {
+    .lesson-timeline li { grid-template-columns: 4.1rem 1fr; gap: 6px; font-size: .86rem; }
+    .document-links { gap: 10px; }
+    .document-links a { padding-block: 6px; }
+    #slides .slide-frame { min-height: 260px; }
+    #slides .slide-body { max-width: 90%; }
+    #slides .slide-controls { flex-wrap: wrap; }
+}
