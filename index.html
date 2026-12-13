@@ -709,7 +709,7 @@ const visitorCounterOrigin = 'https://science-portal-visitor-counter.prayer168-s
 })();
 </script>
 
-<script src="data/ai-teaching-articles.js?v=20261212-science-fair-workshop"></script>
+<script src="data/ai-teaching-articles.js?v=20261213-grade6-em"></script>
 
 <!-- Firebase SDK -->
 <script type="module">
@@ -1167,6 +1167,13 @@ function mergeStaticTeachingArticles(items) {
   const merged = dynamicItems.slice();
   const trailing = [];
   entries.forEach(entry => {
+    if (entry.cat === "六年級" && entry.url === "https://prayer168.github.io/blackbear-electromagnetism-lab/") {
+      const related = merged.findIndex(item => item.cat === entry.cat && item.name === "奇妙的電磁世界");
+      if (related >= 0) {
+        merged.splice(related + 1, 0, entry);
+        return;
+      }
+    }
     const pinToCategoryTop = entry.cat === "網站設計"
       && String(entry.url).startsWith("https://bearflow-ai-video-studio.vercel.app");
     if (!pinToCategoryTop) {

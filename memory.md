@@ -1,5 +1,9 @@
 # 🐻 Science Portal — memory.md
 
+## 2026-12-13 更新：六年級單元四
+
+- 新增「單元四｜電磁作用」固定入口，連至 https://prayer168.github.io/blackbear-electromagnetism-lab/ 。在「奇妙的電磁世界」旁顯示，保留原教材，沿用網址去重，不寫入 Firestore。
+
 ## 2026-12-12 更新：從好奇心到科學發展
 
 - 「科展」新增「從好奇心到科學發展｜科展精神、態度與研究方法」，網址 https://prayer168.github.io/from-curiosity-to-scientific-development/ ，圖示 🔎。

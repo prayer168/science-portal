@@ -322,5 +322,11 @@ window.AI_TEACHING_ARTICLES = [
     "name": "2026-11-17 南區策略聯盟說課教材網站",
     "url": "https://prayer168.github.io/science-portal/teaching/kitchen-science/",
     "icon": "🧪"
+  },
+  {
+    "cat": "六年級",
+    "name": "單元四｜電磁作用",
+    "url": "https://prayer168.github.io/blackbear-electromagnetism-lab/",
+    "icon": "🧲"
   }
 ];
