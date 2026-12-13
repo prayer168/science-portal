@@ -49,3 +49,12 @@ td { width: 39%; height: 48px; }
     background: #f4faf7;
 }
 @media print { .lesson-block { break-inside: avoid; } }
+
+.worksheet .sheet-side + .sheet-side { margin-top: 25px; }
+.worksheet .writing-line { min-height: 8.5mm; }
+.worksheet [id^="step-"]:target { outline: 2px solid #5e9b8b; outline-offset: 4px; }
+@media print {
+    .worksheet .sheet-side + .sheet-side { break-before: page; margin-top: 0; }
+    .worksheet .writing-line { margin: 1.7mm 0; }
+    .worksheet [id^="step-"]:target { outline: none; }
+}

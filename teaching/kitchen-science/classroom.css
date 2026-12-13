@@ -55,3 +55,39 @@
     .download-card .format-links { grid-column: 2; grid-row: 1 / 3; align-self: center; }
     .downloads .format-link { padding-inline: 6px; font-size: .78rem; }
 }
+
+/* Keep the classroom prompt readable on the projector and on phones. */
+#slides .slide-frame {
+    background-image: linear-gradient(90deg, #08232bf5 0%, #08232bee 59%, #08232b4d 100%), var(--slide-image);
+}
+#slides .slide-body { max-width: 77%; }
+#slides .student-prompt {
+    display: grid;
+    gap: 3px;
+    margin: 12px 0 0;
+    padding: 7px 12px;
+    border-radius: 8px;
+    background: #17594fe8;
+}
+.student-prompt b { color: #b3f6df; }
+.experiment-procedure { margin: 8px 0; padding-left: 1.6em; }
+.experiment-procedure li { padding: 2px 0; }
+.resource-jump {
+    border: 1px solid #7aa499;
+    border-radius: 6px;
+    padding: 5px 9px;
+    background: #d9f3e8;
+    color: #112f29;
+}
+.extension-link { margin: 8px 0 14px; }
+@media (max-width: 700px) {
+    #slides .slide-frame {
+        min-height: 390px;
+        background-image: linear-gradient(90deg, #08232bf7, #08232bc9), var(--slide-image);
+    }
+    #slides .slide-body { max-width: 100%; }
+    #slides .slide-top, #slides .slide-bottom { font-size: .82rem; }
+    #journey .lesson-timeline { gap: 4px; margin-block: 8px; }
+    #journey .lesson-timeline li { padding-block: 5px; }
+    #experiment-run .steps { margin-block: 12px; }
+}
