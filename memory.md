@@ -1,5 +1,9 @@
 # 🐻 Science Portal — memory.md
 
+## 2026-12-14 更新｜食蟲植物科學探究中心
+
+「教學網站」透過 data/ai-teaching-articles.js 固定清單加入 🪴 食蟲植物科學探究中心 https://prayer168.github.io/carnivorous-plant-lab/ ，沿用網址去重。保留「科學探究」的 AI-SIM 與四年級照顧手冊，未寫入 Firestore。
+
 ## 2026-12-13 更新：六年級單元四
 
 - 新增「單元四｜電磁作用」固定入口，連至 https://prayer168.github.io/blackbear-electromagnetism-lab/ 。在「奇妙的電磁世界」旁顯示，保留原教材，沿用網址去重，不寫入 Firestore。

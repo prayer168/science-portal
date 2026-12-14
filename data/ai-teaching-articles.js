@@ -1,5 +1,11 @@
 window.AI_TEACHING_ARTICLES = [
   {
+    "cat": "教學網站",
+    "name": "食蟲植物科學探究中心",
+    "url": "https://prayer168.github.io/carnivorous-plant-lab/",
+    "icon": "🪴"
+  },
+  {
     "cat": "科展",
     "name": "從好奇心到科學發展｜科展精神、態度與研究方法",
     "url": "https://prayer168.github.io/from-curiosity-to-scientific-development/",
