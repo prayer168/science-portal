@@ -939,7 +939,7 @@ const DEFAULT_CATS = [
 window.DEFAULT_CATS = DEFAULT_CATS;
 
 // ── 類別固定排序：列在此清單的類別依序排列，未列出的自訂類別依原順序排在最後 ──
-const CAT_ORDER = ['三年級','四年級','五年級','六年級','七年級','八年級','九年級','教學應用','教學文章','AI程式設計','skill','待公佈','休閒（動動腦）'];
+const CAT_ORDER = ['三年級','四年級','五年級','六年級','七年級','八年級','九年級','教學應用','教學文章','AI程式設計','skill','生涯規劃','待公佈','休閒（動動腦）'];
 function orderCats(cats) {
   return cats.slice().sort((a, b) => {
     const ia = CAT_ORDER.indexOf(a.key), ib = CAT_ORDER.indexOf(b.key);
@@ -1099,6 +1099,8 @@ function staticPortalEntries() {
   return [...staticTeachingArticles(), ...STATIC_SKILL_REPORTS, {
     cat: "教學應用", name: "智慧投影｜Smart Projection", url: "https://smart-projection-pi.vercel.app/", icon: "📽️"
   }, {
+    cat: "生涯規劃", name: "山海任我行｜倒數計時", url: "https://prayer168.github.io/mountain-sea-countdown/", icon: "⛰️"
+  }, {
     cat: "待公佈", name: "待公佈網站｜Google 帳號登入", url: "https://ai-skill-atlas.vercel.app/unpublished", icon: "🔒"
   }, {
     cat: "網站設計", name: "GitHub 完全實戰手冊", url: "https://github-handbook-zh-tw.vercel.app/handbook/", icon: "📚"
@@ -1137,7 +1139,7 @@ function withoutRetiredCategories(cats) {
 
 function ensureStaticTeachingArticleCategory(cats) {
   const source = withoutRetiredCategories(cats);
-  const staticCategories = [{ key: "待公佈", emoji: "🔒", desc: "私人網站收藏，須以授權 Google 帳號登入", color: "#526c84", custom: true }, STATIC_TEACHING_ARTICLE_CATEGORY, STATIC_AI_PROGRAMMING_CATEGORY, { key: "網站設計", emoji: "🎨", desc: "網站設計與開發資源", color: "#6c5ce7", custom: true }];
+  const staticCategories = [{ key: "待公佈", emoji: "🔒", desc: "私人網站收藏，須以授權 Google 帳號登入", color: "#526c84", custom: true }, STATIC_TEACHING_ARTICLE_CATEGORY, STATIC_AI_PROGRAMMING_CATEGORY, { key: "網站設計", emoji: "🎨", desc: "網站設計與開發資源", color: "#6c5ce7", custom: true }, { key: "生涯規劃", emoji: "🧭", desc: "人生下半場與生涯規劃相關網站", color: "#e67e22", custom: true }];
   const missingCategories = staticCategories.filter(category => !source.some(c => c.key === category.key));
   const merged = [...source, ...missingCategories];
   return orderCats(applyCatEmoji(dedupeCatsByKey(merged)));
@@ -1470,6 +1472,7 @@ const MATERIAL_ICON_MAP = {
     'CIRN教學影音網': '📺',
     '自然互動數位教材網站 維護更新技術文件': '🔧',
     '黑熊老師自然科學數位教材中心 教材資料統計圖表': '📈',
+    '山海任我行｜倒數計時': '⛰️',
 };
 
 const CAT_EMOJI_MAP = {
@@ -1494,6 +1497,7 @@ const CAT_EMOJI_MAP = {
     '科展': '🏆',
     '科學探究': '🔎',
     '教學文章': '📄',
+    '生涯規劃': '🧭',
 };
 
 
