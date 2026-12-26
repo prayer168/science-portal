@@ -1103,6 +1103,8 @@ const STATIC_SKILL_REPORTS = [
 
 function staticPortalEntries() {
   return [...staticTeachingArticles(), ...STATIC_SKILL_REPORTS, {
+    cat: "教學應用", name: "Kahoot! × Wayground 教學評量實作工作坊 第二版（2026.12.26）", url: "https://prayer168.github.io/science-portal/workshop-20261226/", icon: "💼"
+  }, {
     cat: "教學應用", name: "智慧投影｜Smart Projection", url: "https://smart-projection-pi.vercel.app/", icon: "📽️"
   }, {
     cat: "生涯規劃", name: "山海任我行｜倒數計時", url: "https://prayer168.github.io/mountain-sea-countdown/", icon: "⛰️"
@@ -1196,6 +1198,13 @@ function mergeStaticTeachingArticles(items) {
       const related = merged.findIndex(item => item.cat === entry.cat && item.name === "奇妙的電磁世界");
       if (related >= 0) {
         merged.splice(related + 1, 0, entry);
+        return;
+      }
+    }
+    if (entry.url === "https://prayer168.github.io/science-portal/workshop-20261226/") {
+      const first = merged.findIndex(item => item.cat === entry.cat && item.name === "Kahoot! × Wayground 教學評量實作工作坊");
+      if (first >= 0) {
+        merged.splice(first + 1, 0, entry);
         return;
       }
     }
