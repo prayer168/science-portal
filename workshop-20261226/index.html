@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kahoot! × Wayground 教學評量實作工作坊 第二版（2026.12.26）</title>
+<meta name="description" content="黑熊老師的食蟲植物評量工作坊。下載學員講義、試算表、圖表和題庫，跟著兩小時的實作完成兩份評量。">
+<link rel="icon" href="../favicon.png">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:22px}body{margin:0;font-family:"Segoe UI","Microsoft JhengHei",sans-serif;color:#f4faf9;background:#0d181b;line-height:1.6;--mint:#bafb88;--dim:#b3c7c8;--line:#304447}
+a,button{color:inherit;text-decoration:none;cursor:pointer;transition:.16s;background:none;border:0;font:inherit}button{padding:0}a:hover,button:hover{color:var(--mint)}:focus-visible{outline:3px solid #ffcf65;outline-offset:4px}header,main,footer{width:min(1170px,91%);margin:auto}header,nav,.brand,.actions,.row,.flex,footer,.tools{display:flex;align-items:center;gap:18px;flex-wrap:wrap}header,.row,.flex,footer{justify-content:space-between}header{padding:20px 0}.brand{font-weight:800;gap:10px;font-size:17px}.brand img{width:39px}nav{color:#cce0dc;font-weight:600;gap:28px}nav button{border:1px solid #49645e;border-radius:30px;padding:6px 16px}
+.hero{border-radius:26px;overflow:hidden;position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;background:radial-gradient(ellipse at 74% 78%,#235843,transparent 53%),linear-gradient(112deg,#172e31,#112626);padding:48px 4.4%;border:1px solid #305149}
+.eyebrow,.num,small{font-family:Consolas,monospace;font-weight:700;letter-spacing:1px}.eyebrow{font-size:16px;color:#acedd4;display:flex;align-items:center;gap:14px}.edition{background:#c2faa0;color:#142c25;padding:2px 11px;border-radius:5px;font-size:14px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(39px,4.35vw,57px);line-height:1.19;letter-spacing:-.04em;margin:22px 0 17px}h1 span{color:var(--mint)}h1 b{font-size:.82em;letter-spacing:.01em}.info{color:#cae1d8;font-size:17px}.intro{position:relative}.actions{margin-top:29px;gap:12px}.btn,.buttons a,.tools button{border-radius:10px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 20px;border:1px solid #69817e;background:#122629;color:white}.main,.tools .main{background:var(--mint);color:#0c2417;border-color:transparent}.btn:hover,.tools button:hover,.buttons a:hover{background:#e1ffcb;color:#10271b;transform:translateY(-1px)}.art{position:absolute;z-index:-1;right:20%;bottom:-1%;width:26%;pointer-events:none}.qr{background:#f7fff8;color:#102926;border-radius:17px;text-align:center;padding:11px 11px 16px;width:188px;box-shadow:0 14px 45px #09181544}.qr img{display:block;width:100%;border-radius:10px;margin-bottom:6px}.qr a{display:block;font-weight:800}.qr a:hover{color:#176145}.qr small{font-size:13px;font-family:inherit;letter-spacing:0;color:#476058}
+section{margin:46px 0}h2{font-size:28px;letter-spacing:.02em;display:flex;align-items:center;gap:15px;line-height:1.36;margin-bottom:19px}.num{font-size:16px;color:var(--mint);border-bottom:2px solid;padding-bottom:2px}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.res article,.platform,.clock{padding:23px 25px;border:1px solid var(--line);border-radius:18px;background:#162529}.res h3{font-size:21px;margin:12px 0 2px}.res p,.platform p,.dim,footer{color:var(--dim);font-size:15px}.fileIcon{display:flex;align-items:center;justify-content:space-between;color:#9af2cc}.fileIcon svg{width:32px;height:32px}.fileIcon small{font-size:14px}.res article:first-child .fileIcon{color:#ffbe80}.res article:last-child .fileIcon{color:#9dc6ff}.buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.buttons a,.tools button{font-size:15px;padding:9px 13px;border-color:#43595b}.buttons a:first-child{color:#121e21;background:#e6efea}.buttons a:hover{background:var(--mint)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}.platform{--accent:#c5adff;background:linear-gradient(135deg,#29253e,#172229);border-color:#493d65}.way{--accent:#72e5dc;background:linear-gradient(135deg,#113739,#15282c);border-color:#285559}.platform h3{color:var(--accent);font-size:30px}.platform .flex a{color:var(--accent);font-weight:bold}.platform p{margin:5px 0 19px}.row{padding:14px 0;border-top:1px solid #ffffff24;gap:5px 10px}.row:last-child{padding-bottom:0}.row a{color:var(--accent);padding:4px;font-weight:700}.row a:hover{text-decoration:underline}.row span{display:flex;gap:12px;flex-wrap:wrap}.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:15px;margin:18px 0}.timeline div{border-top:2px solid #487464;padding-top:11px}.timeline b{display:block;color:var(--mint);font-family:Consolas,monospace;font-size:17px}.timeline p{font-size:15px;color:var(--dim)}
+.clock{text-align:center;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:14px}.tools{justify-content:center;gap:9px}.tools [aria-pressed=true]{background:#38523f;border-color:var(--mint);color:var(--mint)}#digits{font:bold clamp(70px,12vw,152px)/1.05 Consolas,monospace;letter-spacing:-.06em;color:#ffcf65}#status{font-size:18px}.clock:fullscreen,.clock.expand{width:100%;height:100%;border:0;border-radius:0;background:#0d181b;overflow:auto}.clock.expand{position:fixed;inset:0;z-index:5}.clock:is(:fullscreen,.expand) #digits{font-size:min(29vw,45vh)}footer{padding:25px 0 42px;border-top:1px solid var(--line)}dialog{border:0;border-radius:18px;text-align:center;background:#f8fffc;color:#142b2b;padding:22px;width:min(380px,90vw)}dialog::backdrop{background:#000a}dialog img{display:block;width:100%}dialog button{color:#28574c;font-weight:bold;padding:10px}dialog button:hover{color:#162528}dialog h2{justify-content:center;font-size:22px;margin:0}
+@media(max-width:1100px){.art{width:24%;right:21%}.hero{padding:34px 3%}.res article{padding:18px}.buttons a{font-size:14px;padding:9px}.qr{width:165px}}
+@media(max-width:940px){.art{display:none}.res,.cols{grid-template-columns:1fr}.res article{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}.res h3,.buttons{margin:0}.fileIcon{display:none}.timeline{grid-template-columns:repeat(3,1fr)}nav{gap:16px;font-size:14px}}
+@media(max-width:720px){header{gap:12px;padding:14px 0}nav{justify-content:space-between;width:100%;gap:6px}nav button{padding:5px 10px}.hero{padding:25px 18px;display:block}.qr{display:none}.eyebrow{gap:8px;font-size:13px;letter-spacing:0}.edition{font-size:12px;padding:2px 6px}h1{font-size:clamp(23px,7.5vw,44px)}.info{font-size:15px}.info span{display:block}.info i{display:none}.art{display:block;width:110px;right:0;bottom:42px;opacity:.5}.intro{z-index:1}.actions{gap:9px;margin-top:22px}.btn{padding:11px 12px;font-size:14px}.platform,.clock{padding:18px 14px}.timeline{grid-template-columns:1fr 1fr}.timeline b{font-size:15px}.tools button{padding:8px 9px;font-size:14px}section{margin:32px 0}h2{font-size:23px}.row{font-size:15px}.row span{gap:6px}.platform h3{font-size:25px}}
+@media(max-width:410px){.art{width:84px;bottom:54px}}
+</style></head><body>
+<header><a class="brand" href="../#教學應用"><img src="../favicon.png" alt="">黑熊老師數位教材中心</a><nav><a href="#materials">講義簡報</a><a href="#labs">實作專區</a><a href="#timer">計時器</a><button id="share">分享網站 ↗</button></nav></header>
+<main>
+<div class="hero">
+<div class="intro"><div class="eyebrow"><span class="edition">第二版</span>2026.12.26　10:00 – 12:00</div>
+<h1>Kahoot! <span>×</span> Wayground<br><b>教學評量實作工作坊</b></h1>
+<p class="info">食蟲植物觀察站<i>　／　</i><span style="white-space:nowrap">講師　陳賢宗（黑熊老師）</span></p>
+<div class="actions"><a class="btn main" href="files/kit.zip" download="學員實作素材包.zip"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>下載素材包 ZIP</a><a class="btn" href="files/guide.pdf" target="_blank">學員講義 ↗</a></div></div>
+<img class="art" src="trap.svg" alt="">
+<div class="qr"><a href="https://drive.google.com/file/d/1wOeKQ-maATiqKbPaUbdjCip1oM_TxCgq/view?usp=drive_link" target="_blank"><img src="kit-qr.png" alt="Google 雲端硬碟素材包 QR Code">掃碼下載素材包</a><small>Google 雲端硬碟 ↗</small></div></div>
+<section id="materials"><h2><span class="num">01</span>工作坊教材</h2><div class="res">
+<article><div class="fileIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h18v13H3zM12 17v5m-5 0 5-5 5 5M7 12l4-4 3 3 3-3"/></svg><small>81 張</small></div><div><h3>兩小時整合簡報</h3><p>含報到、實作、休息及互測倒數</p></div><div class="buttons"><a target="_blank" href="files/workshop.pdf">閱讀 PDF ↗</a><a download href="files/workshop.pptx">PowerPoint ↓</a></div></article><article><div class="fileIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4q5-2 9 1 4-3 9-1v16q-5-2-9 1-4-3-9-1zM12 5v16"/></svg><small>24 頁</small></div><div><h3>學員實作講義</h3><p>第 1–16 頁跟課，第 17–24 頁延伸</p></div><div class="buttons"><a target="_blank" href="files/guide.pdf">閱讀 PDF ↗</a><a download href="files/guide.docx">Word ↓</a></div></article><article><div class="fileIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h7v7H3zM3 14h7v7H3zM14 3h7v7h-7zM14 14h3v3h4v4h-7z"/></svg><small>A4 / 16:9</small></div><div><h3>素材包下載海報</h3><p>A4 列印張貼，橫式海報現場投影</p></div><div class="buttons"><a target="_blank" href="files/poster.pdf">A4 PDF ↗</a><a download href="files/screen.pptx">投影版 ↓</a><a href="files/screen.png" target="_blank">PNG</a></div></article></div></section>
+<section id="labs"><h2><span class="num">02</span>分平台實作</h2>
+<p class="dim" style="margin-bottom:18px">請先解壓縮素材包。Windows 按右鍵選「解壓縮全部」，Mac 按兩下 ZIP。兩份 Excel 請分別上傳至對應平台。</p><div class="cols"><article class="platform "><div class="flex"><h3>Kahoot!</h3><a target="_blank" href="https://create.kahoot.it/">開啟教師網站 ↗</a></div><p>匯入 3 題，加上圖表題與導入投影片。</p><div class="row">Excel 匯入檔<span><a href="files/traps.xlsx" download>traps.xlsx ↓</a></span></div><div class="row">實機圖解講義<span><a href="files/kahoot-guide.pdf" target="_blank">PDF ↗</a><a href="files/kahoot-guide.docx" download>Word ↓</a></span></div><div class="row">操作簡報<span><a href="files/kahoot.pdf" target="_blank">PDF ↗</a><a href="files/kahoot.pptx" download>PowerPoint ↓</a></span></div><div class="row">10 題與投影片<span><a href="files/k-bank.txt" download>題庫 TXT ↓</a></span></div><div class="row">圖表題<span><a href="files/chart1.png" download>chart1.png ↓</a><a href="files/chart2.png" download>chart2.png ↓</a></span></div></article><article class="platform way"><div class="flex"><h3>Wayground</h3><a target="_blank" href="https://wayground.com/">開啟教師網站 ↗</a></div><p>匯入 8 題，新增 Q09 分類題，延伸至 13 題型。</p><div class="row">Excel 匯入檔<span><a href="files/import.xlsx" download>import.xlsx ↓</a></span></div><div class="row">實機圖解講義<span><a href="files/wayground-guide.pdf" target="_blank">PDF ↗</a><a href="files/wayground-guide.docx" download>Word ↓</a></span></div><div class="row">操作簡報<span><a href="files/wayground.pdf" target="_blank">PDF ↗</a><a href="files/wayground.pptx" download>PowerPoint ↓</a></span></div><div class="row">13 題與解析<span><a href="files/w-bank.txt" download>題庫 TXT ↓</a></span></div><div class="row">標籤與熱點題<span><a href="files/Q12.png" download>Q12.png ↓</a><a href="files/Q13.png" download>Q13.png ↓</a></span></div></article></div></section>
+<section><h2><span class="num">03</span>今日流程</h2>
+<div class="timeline"><div><b>10:00 – 10:20</b>暖身與題型比較<p>登入、解壓縮、讀圖</p></div><div><b>10:20 – 10:55</b>Kahoot!<p>示範 15 分、實作 20 分</p></div><div><b>10:55 – 11:00</b>中場休息<p>準備 import.xlsx</p></div><div><b>11:00 – 11:40</b>Wayground<p>示範 15 分、實作 25 分</p></div><div><b>11:40 – 12:00</b>互測與回饋<p>試玩 12 分、修題 8 分</p></div></div></section>
+<section id="timer"><h2><span class="num">04</span>課堂倒數計時器</h2>
+<div class="clock" id="clock">
+<div class="tools" id="modes"><button data-min="30" aria-pressed="true">課前報到 30 分</button><button data-min="20">Kahoot! 20 分</button><button data-min="5">休息 5 分</button><button data-min="25">Wayground 25 分</button><button data-min="12">交換試玩 12 分</button></div>
+<div id="digits" role="timer">30:00</div><div id="status" aria-live="polite">課前報到 30 分　準備開始</div>
+<div class="tools"><button id="start" class="main">開始</button><button id="reset">重設</button><button id="full">全螢幕</button></div></div></section>
+</main><footer><a href="../#教學應用">← 返回黑熊老師自然科學數位教材中心</a><span>謙懿科技　2026.12.26</span></footer>
+<dialog id="dialog"><h2>掃碼開啟第二版教材網站</h2><img src="site-qr.png" alt="教材網站 QR Code"><a class="btn main" href="site-qr.png" download>下載網站 QR Code</a> <button id="close">關閉</button></dialog>
+<script>
+const $=id=>document.getElementById(id);
+$('share').onclick=()=>$('dialog').showModal();
+$('close').onclick=()=>$('dialog').close();
+let choice=document.querySelector('[data-min]'),left=1800000,until=0;
+function paint(){
+ const sec=Math.ceil(left/1000);
+ $('digits').textContent=[Math.floor(sec/60),sec%60].map(x=>String(x).padStart(2,'0')).join(':');
+ $('digits').style.color=sec<=60?'#ff997b':'';
+}
+function state(label,button){
+ $('status').textContent=choice.textContent+'　'+label;
+ $('start').textContent=button;paint()
+}
+function reset(){until=0;left=Number(choice.dataset.min)*60000;state('準備開始','開始')}
+$('modes').onclick=e=>{
+ if(!e.target.dataset.min||choice===e.target)return;
+ choice.setAttribute('aria-pressed','false');choice=e.target;choice.setAttribute('aria-pressed','true');reset()
+}
+function tick(){
+ if(!until)return;
+ left=Math.max(0,until-Date.now());
+ if(!left){until=0;state('時間到','重新開始')}else paint()
+}
+$('start').onclick=()=>{
+ if(until){tick();until=0;if(left)state('已暫停','繼續')}
+ else{if(!left)reset();until=Date.now()+left;state('倒數中','暫停')}
+}
+setInterval(tick,200);document.addEventListener('visibilitychange',tick);
+$('reset').onclick=reset;
+const box=$('clock');
+function resize(){$('full').textContent=document.fullscreenElement||box.classList.contains('expand')?'退出全螢幕':'全螢幕'}
+$('full').onclick=async()=>{
+ if(document.fullscreenElement)await document.exitFullscreen();
+ else if(box.classList.contains('expand'))box.classList.remove('expand');
+ else try{await box.requestFullscreen()}catch{box.classList.add('expand')}
+ resize()
+}
+document.addEventListener('fullscreenchange',resize);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){box.classList.remove('expand');resize()}})
+</script></body></html>
