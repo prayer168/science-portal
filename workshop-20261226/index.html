@@ -48,8 +48,15 @@ section{margin:46px 0}h2{font-size:28px;letter-spacing:.02em;display:flex;align-
 .pair img{width:100%;border-radius:6px;display:block}.pair strong{font-size:clamp(16px,1.5vw,21px)}
 @media(max-width:940px){.hero{flex-direction:column;align-items:flex-start;gap:22px}.pair{width:min(100%,460px)}}
 @media(max-width:720px){.pair{gap:10px}.pair a{gap:7px;padding:9px}.pair strong{font-size:clamp(14px,4vw,18px)}}
+#skills .cols{margin:18px 0 22px}#skills article{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+#skills h3{font-size:22px}#skills small,#skills summary,#skills details a{color:var(--accent)}
+#skills .buttons{margin:0 0 18px}#skills details{width:100%;border-top:1px solid #ffffff33;padding-top:14px}
+#skills summary{cursor:pointer;font-weight:700}#skills blockquote{margin:12px 0;padding:12px 16px;background:#0e1b21;border-left:3px solid var(--accent);overflow-wrap:anywhere;user-select:all}
+#skills details p{margin:12px 0 0}#skills ol{padding-left:24px;color:#cce0dc}#skills li{margin:7px 0}#skills code{color:var(--mint);overflow-wrap:anywhere}
+@media(max-width:980px){nav{gap:12px}}
+@media(max-width:720px){nav{gap:5px;font-size:13px}nav button{padding:5px 6px}#skills h3{font-size:19px}}
 </style></head><body>
-<header><a class="brand" href="../#教學應用"><img src="../favicon.png" alt="">黑熊老師數位教材中心</a><nav><a href="#materials">講義簡報</a><a href="#labs">實作專區</a><a href="#timer">計時器</a><button id="share">分享網站 ↗</button></nav></header>
+<header><a class="brand" href="../#教學應用"><img src="../favicon.png" alt="">黑熊老師數位教材中心</a><nav><a href="#materials">講義簡報</a><a href="#labs">實作專區</a><a href="#skills">命題 Skill</a><a href="#timer">計時器</a><button id="share">分享網站 ↗</button></nav></header>
 <main>
 <div class="hero">
 <div class="intro"><div class="eyebrow"><span class="edition">第二版</span>2026.12.26　10:00 – 12:00</div>
@@ -66,9 +73,37 @@ section{margin:46px 0}h2{font-size:28px;letter-spacing:.02em;display:flex;align-
 <article><div class="fileIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h18v13H3zM12 17v5m-5 0 5-5 5 5M7 12l4-4 3 3 3-3"/></svg><small>81 張</small></div><div><h3>兩小時整合簡報</h3><p>含五段倒數。自動校準需講師電腦的捷徑。</p></div><div class="buttons"><a target="_blank" href="files/workshop.pdf?v=20261226pair">閱讀 PDF ↗</a><a download href="files/workshop.pptx?v=20261226pair">PowerPoint ↓</a></div></article><article><div class="fileIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4q5-2 9 1 4-3 9-1v16q-5-2-9 1-4-3-9-1zM12 5v16"/></svg><small>24 頁</small></div><div><h3>學員實作講義</h3><p>第 1–16 頁跟課，第 17–24 頁延伸</p></div><div class="buttons"><a target="_blank" href="files/guide.pdf?v=20261226dual">閱讀 PDF ↗</a><a download href="files/guide.docx?v=20261226dual">Word ↓</a></div></article><article><div class="fileIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3h7v7H3zM3 14h7v7H3zM14 3h7v7h-7zM14 14h3v3h4v4h-7z"/></svg><small>A4 / 16:9</small></div><div><h3>視訊報到與教材下載海報</h3><p>雙 QR Code，供 A4 列印與現場投影</p></div><div class="buttons"><a target="_blank" href="files/poster.pdf?v=20261226dual">A4 PDF ↗</a><a download href="files/screen.pptx?v=20261226dual">投影版 ↓</a><a href="files/screen.png?v=20261226dual" target="_blank">PNG</a></div></article></div></section>
 <section id="labs"><h2><span class="num">02</span>分平台實作</h2>
 <p class="dim" style="margin-bottom:18px"><a style="color:var(--mint);text-decoration:underline" target="_blank" href="https://drive.google.com/file/d/1wOeKQ-maATiqKbPaUbdjCip1oM_TxCgq/view?usp=drive_link">Google 雲端硬碟備用下載</a>　請先解壓縮素材包。Windows 按右鍵選「解壓縮全部」，Mac 按兩下 ZIP。兩份 Excel 請分別上傳至對應平台。</p><div class="cols"><article class="platform "><div class="flex"><h3>Kahoot!</h3><a target="_blank" href="https://create.kahoot.it/">開啟教師網站 ↗</a></div><p>匯入 3 題，加上圖表題與導入投影片。</p><div class="row">Excel 匯入檔<span><a href="files/traps.xlsx" download>traps.xlsx ↓</a></span></div><div class="row">實機圖解講義<span><a href="files/kahoot-guide.pdf" target="_blank">PDF ↗</a><a href="files/kahoot-guide.docx" download>Word ↓</a></span></div><div class="row">操作簡報<span><a href="files/kahoot.pdf" target="_blank">PDF ↗</a><a href="files/kahoot.pptx" download>PowerPoint ↓</a></span></div><div class="row">10 題與投影片<span><a href="files/k-bank.txt" download>題庫 TXT ↓</a></span></div><div class="row">圖表題<span><a href="files/chart1.png" download>chart1.png ↓</a><a href="files/chart2.png" download>chart2.png ↓</a></span></div></article><article class="platform way"><div class="flex"><h3>Wayground</h3><a target="_blank" href="https://wayground.com/">開啟教師網站 ↗</a></div><p>匯入 8 題，新增 Q09 分類題，延伸至 13 題型。</p><div class="row">Excel 匯入檔<span><a href="files/import.xlsx" download>import.xlsx ↓</a></span></div><div class="row">實機圖解講義<span><a href="files/wayground-guide.pdf" target="_blank">PDF ↗</a><a href="files/wayground-guide.docx" download>Word ↓</a></span></div><div class="row">操作簡報<span><a href="files/wayground.pdf" target="_blank">PDF ↗</a><a href="files/wayground.pptx" download>PowerPoint ↓</a></span></div><div class="row">13 題與解析<span><a href="files/w-bank.txt" download>題庫 TXT ↓</a></span></div><div class="row">標籤與熱點題<span><a href="files/Q12.png" download>Q12.png ↓</a><a href="files/Q13.png" download>Q13.png ↓</a></span></div></article></div></section>
-<section><h2><span class="num">03</span>今日流程</h2>
+<section id="skills">
+<h2><span class="num">03</span>命題 Skill 下載與安裝</h2>
+<p class="dim">要用 Codex 製作自己的題庫，請下載對應的 Skill。只跟著講義做課堂實作，使用上方的素材包即可。</p>
+<div class="cols">
+<article class="platform ">
+<small>v1.4.2</small>
+<h3>自然科 Kahoot 命題</h3>
+<p>從 Excel 建題到單人試玩。食蟲植物範例含 10 道題目、2 張投影片和 2 張圖表。</p>
+<div class="buttons"><a href="https://github.com/prayer168/natural-science-kahoot-assessment/releases/download/v1.4.2/natural-science-kahoot-assessment-1.4.2.zip">下載 Skill ZIP ↓</a><a href="https://github.com/prayer168/natural-science-kahoot-assessment#readme" target="_blank" rel="noopener">GitHub 安裝說明 ↗</a></div>
+<details><summary>試用食蟲植物範例</summary><p>安裝後將這段話貼到 Codex 的新對話。</p>
+<blockquote>請用 $natural-science-kahoot-assessment 檢查內附的 examples/plants/plan142.json，列出題數、投影片數、圖表題秒數和正解。只做本機驗證，不登入或上傳。</blockquote>
+<a href="https://github.com/prayer168/natural-science-kahoot-assessment/releases/tag/v1.4.2" target="_blank" rel="noopener">查看發布紀錄與檔案校驗值 ↗</a></details>
+</article>
+<article class="platform way">
+<small>2026.12.26 工作坊版</small>
+<h3>Wayground Assessment Builder</h3>
+<p>用 13 種題型製作評量。先匯出 8 題，再依清單補上分類、拖放、下拉、標籤及熱點題。</p>
+<div class="buttons"><a href="https://github.com/prayer168/wayground-assessment-builder/releases/download/workshop-2026.12.26/wayground-assessment-builder-2026.12.26.zip">下載 Skill ZIP ↓</a><a href="https://github.com/prayer168/wayground-assessment-builder#readme" target="_blank" rel="noopener">GitHub 安裝說明 ↗</a></div>
+<details><summary>試用食蟲植物範例</summary><p>安裝後將這段話貼到 Codex 的新對話。</p>
+<blockquote>請用 $wayground-assessment-builder 讀取內附的 assets/plants/bank.json，在工作區輸出 Excel、互動題清單與教師審題稿。只做本機驗證，不登入或上傳。</blockquote>
+<a href="https://github.com/prayer168/wayground-assessment-builder/releases/tag/workshop-2026.12.26" target="_blank" rel="noopener">查看發布紀錄與檔案校驗值 ↗</a></details>
+</article>
+</div>
+<h3>安裝到 Codex</h3>
+<ol><li>解壓縮 ZIP，找到直接含有 <code>SKILL.md</code> 的資料夾，保留資料夾名稱和所有子目錄。</li>
+<li>將整個資料夾放到技能目錄。Windows 用 <code>%USERPROFILE%\.codex\skills\</code>，macOS 或 Linux 用 <code>~/.codex/skills/</code>。若已有同名版本，先移到其他位置備份。</li>
+<li>重新啟動 Codex，展開上方「試用食蟲植物範例」。Python 套件與瀏覽器需求詳見各自的 GitHub 安裝說明。</li></ol>
+</section>
+<section><h2><span class="num">04</span>今日流程</h2>
 <div class="timeline"><div><b>10:00 – 10:20</b>暖身與題型比較<p>登入、解壓縮、讀圖</p></div><div><b>10:20 – 10:55</b>Kahoot!<p>示範 15 分、實作 20 分</p></div><div><b>10:55 – 11:00</b>中場休息<p>準備 import.xlsx</p></div><div><b>11:00 – 11:40</b>Wayground<p>示範 15 分、實作 25 分</p></div><div><b>11:40 – 12:00</b>互測與回饋<p>試玩 12 分、修題 8 分</p></div></div></section>
-<section id="timer"><h2><span class="num">04</span>課堂倒數計時器</h2>
+<section id="timer"><h2><span class="num">05</span>課堂倒數計時器</h2>
 <div class="clock" id="clock">
 <div class="tools" id="modes"><button data-min="30" aria-pressed="true">課前報到 30 分</button><button data-min="20">Kahoot! 20 分</button><button data-min="5">休息 5 分</button><button data-min="25">Wayground 25 分</button><button data-min="12">交換試玩 12 分</button></div>
 <div id="dateTW"></div>
