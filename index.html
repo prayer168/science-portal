@@ -991,6 +991,11 @@ function staticTeachingArticles() {
 }
 
 const STATIC_SKILL_REPORTS = [
+  {cat:"skill", name:"國小自然科定期評量命題 v1.2.0｜試卷、教師答案與雙向細目表", url:"https://github.com/prayer168/natural_test_paper_proposition-process_skill", icon:"🔬"},
+  {cat:"skill", name:"Kahoot 智慧命題與自動匯入 v1.0.0", url:"https://github.com/prayer168/kahoot-question-bank-automation", icon:"📝"},
+  {cat:"skill", name:"AI 協作文章技能 v1.1.0", url:"https://github.com/prayer168/freeai", icon:"✍️"},
+  {cat:"skill", name:"互動自然教材與技能建立工具 v1.0.0", url:"https://github.com/prayer168/skill_creator", icon:"🛠️"},
+  {cat:"skill", name:"互動式數位教材中心建置 v1.0.0", url:"https://github.com/prayer168/science-portal/tree/main/skills/science-portal", icon:"📚"},
   {
     cat: "skill",
     name: "AI 智慧評量｜Kahoot! × Wayground 跨平台命題與自動匯入（v3.0.0 國小全領域版）",
@@ -1005,7 +1010,7 @@ const STATIC_SKILL_REPORTS = [
   },
   {
     cat: "skill",
-    name: "多媒體查證、教材與影片驗證｜Verify Content v3.2.0",
+    name: "多媒體查證、教材與影片驗證｜Verify Content v3.11.0",
     url: "https://github.com/prayer168/verify-content",
     icon: "🔎"
   },
@@ -1053,7 +1058,7 @@ const STATIC_SKILL_REPORTS = [
   },
   {
     cat: "skill",
-    name: "簡報需求工作室｜30 種風格預覽與點選表單",
+    name: "簡報需求工作室 v2.2.0｜30 種風格預覽與點選表單",
     url: "https://prayer168.github.io/presentation-slides-skill-bear/ui/",
     icon: "🎨"
   },
@@ -1311,6 +1316,11 @@ function saveData(d) {
 
 // ── 教材 icon / 類別 emoji 強制對照表（蓋過 Firestore/localStorage 舊資料）──
 const MATERIAL_ICON_MAP = {
+    '國小自然科定期評量命題 v1.2.0｜試卷、教師答案與雙向細目表': '🔬',
+    'Kahoot 智慧命題與自動匯入 v1.0.0': '📝',
+    'AI 協作文章技能 v1.1.0': '✍️',
+    '互動自然教材與技能建立工具 v1.0.0': '🛠️',
+    '互動式數位教材中心建置 v1.0.0': '📚',
     '星光科學工坊｜聖誕自然科學密室逃脫': '🎄',
     '黑熊老師自走玩具 3D 拆解與斜坡物理探究實驗室': '🐻',
     '黑熊老師 AI 團隊辦公室': '🏢',

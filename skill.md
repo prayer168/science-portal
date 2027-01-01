@@ -1,5 +1,7 @@
 ---
 name: science-portal
+metadata:
+  version: 1.0.0
 description: >
   互動式數位教材中心建置技能。當使用者想要建立一個收錄多個互動教材連結的網站，
   並具備分類管理、Firebase 雲端同步、Google 帳號後台登入等功能時，使用本技能。
@@ -65,7 +67,7 @@ service cloud.firestore {
     match /{document=**} {
       allow read:  if true;
       allow write: if request.auth != null
-                   && request.auth.token.email == "管理員email@gmail.com";
+                   && request.auth.token.email == "admin@example.invalid";
     }
   }
 }
